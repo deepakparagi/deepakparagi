@@ -57,8 +57,8 @@ $ live_lab        https://deepakparagi.github.io/deepcipher-portfolio/
 <!-- LIVE_RECENT_START -->
 | Repository | Language | Last Push |
 |:---|:---|:---|
-| [**deepcipher-portfolio**](https://github.com/deepakparagi/deepcipher-portfolio) | `TypeScript` | `2026-12-22` |
 | [**deepakparagi**](https://github.com/deepakparagi/deepakparagi) | `Python` | `2026-12-22` |
+| [**deepcipher-portfolio**](https://github.com/deepakparagi/deepcipher-portfolio) | `TypeScript` | `2026-12-22` |
 | [**atelier-nor**](https://github.com/deepakparagi/atelier-nor) | `TypeScript` | `2026-10-23` |
 | [**deepcipher.studio**](https://github.com/deepakparagi/deepcipher.studio) | `TypeScript` | `2026-10-23` |
 | [**Student-portal**](https://github.com/deepakparagi/Student-portal) | `TypeScript` | `2026-10-22` |
