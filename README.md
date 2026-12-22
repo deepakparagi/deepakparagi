@@ -14,68 +14,11 @@ I'm **Deepak Paragi**, an AI Engineer and Founder at **DeepCipher Studio / DeepC
 
 ### Selected Work
 
-```text
-$ whoami          Deepak Paragi — AI Engineer & Full-Stack Systems Builder
-$ current_focus   Python · FastAPI · RAG (ChromaDB + Ollama) · Scikit-Learn · Next.js
-$ live_lab        https://deepakparagi.github.io/deepcipher-portfolio/
-```
-
-<div align="center">
-  <img src="./assets/neural-core.gif" alt="DeepCipher 3D Neural Core Render (Click portfolio link for interactive WebGL)" width="85%" />
-</div>
-
----
-
-### Selected Verified Work
-
-| System | Engineering Focus | Verified Stack | Links |
-|:---|:---|:---|:---|
-| **Smart Study Portal** | Multi-tier RAG Q&A, PDF/DOCX ingestion & quiz grounding | `Python` `FastAPI` `ChromaDB` `Ollama` `Next.js` `Spring Boot` `MySQL` | [Repo](https://github.com/deepakparagi/Student-portal) |
-| **Outreach Platform** | Multi-tenant AI email drafting & idempotent dispatch | `Python` `FastAPI` `PostgreSQL` `OpenAI SDK` `Next.js` `Docker` | [Repo](https://github.com/deepakparagi/outreach-platform) |
-| **CinePulse AI** | Explainable TF-IDF + Logistic Regression sentiment engine | `Python` `Flask` `Scikit-Learn` `NLTK` `React 19` `TypeScript` | [Repo](https://github.com/deepakparagi/cinepulse-ai-sentiment-analysis) · [Live](https://cinepulse-ai-sentiment-analysis.vercel.app) |
-| **AI Fitness Coach** | Structured 7-day LLM workout & meal synthesis | `Next.js 14` `TypeScript` `OpenAI SDK` `OpenRouter` `jsPDF` | [Repo](https://github.com/deepakparagi/ai-fitness-coach) · [Live](https://ai-fitness-coach-cyan.vercel.app) |
-| **DeepCipher Studio** | Interactive WebGL & motion agency platform | `Next.js` `TypeScript` `Three.js` `GSAP` `Framer Motion` | [Repo](https://github.com/deepakparagi/deepcipher.studio) · [Live](https://deepcipher-studio.vercel.app) |
-
----
-
-### Live GitHub Telemetry
-
-<div align="center">
-  <img src="./assets/metrics-card.svg" alt="Live GitHub Telemetry" width="49%" />
-  <img src="./assets/languages-card.svg" alt="Verified Codebase Languages" width="49%" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="./assets/contributions-heatmap.svg" alt="Contribution Matrix" width="100%" />
-</div>
-
-<details>
-<summary>Recent Activity (Synced Automatically via GitHub Actions)</summary>
-
-<!-- LIVE_RECENT_START -->
-| Repository | Language | Last Push |
-|:---|:---|:---|
-| [**deepakparagi**](https://github.com/deepakparagi/deepakparagi) | `Python` | `2026-12-22` |
-| [**deepcipher-portfolio**](https://github.com/deepakparagi/deepcipher-portfolio) | `TypeScript` | `2026-12-22` |
-| [**atelier-nor**](https://github.com/deepakparagi/atelier-nor) | `TypeScript` | `2026-10-23` |
-| [**deepcipher.studio**](https://github.com/deepakparagi/deepcipher.studio) | `TypeScript` | `2026-10-23` |
-| [**Student-portal**](https://github.com/deepakparagi/Student-portal) | `TypeScript` | `2026-10-22` |
-
-<sub>Auto-synced via GitHub Actions on 2026-12-22 UTC</sub>
-<!-- LIVE_RECENT_END -->
-
-</details>
-
----
-
-### Verified Stack
-
-- **Core:** `Python` · `TypeScript` · `JavaScript` · `SQL` · `FastAPI` · `Next.js` · `React` · `ChromaDB` · `Scikit-Learn` · `Ollama` · `PostgreSQL` · `MySQL`
-- **Applied in Projects:** `Java (Spring Boot 3)` · `Flask` · `Three.js / R3F` · `GSAP` · `Docker` · `pytest` · `GitHub Actions`
-
----
+- [**Smart Study Portal**](https://github.com/deepakparagi/Student-portal) — Multi-tier educational platform combining Next.js 16, Spring Boot 3 / MySQL, and a FastAPI RAG service (PyMuPDF, Sentence-Transformers, ChromaDB, Ollama).
+- [**Outreach Platform**](https://github.com/deepakparagi/outreach-platform) — Multi-tenant AI email drafting and idempotent campaign pipeline built with FastAPI, PostgreSQL, OpenAI SDK, and Next.js 15.
+- [**CinePulse AI**](https://github.com/deepakparagi/cinepulse-ai-sentiment-analysis) — Explainable TF-IDF + Logistic Regression sentiment engine with Flask and React 19 ([Live Demo](https://cinepulse-ai-sentiment-analysis.vercel.app)).
+- [**AI Fitness Coach**](https://github.com/deepakparagi/ai-fitness-coach) — Structured 7-day workout and meal planner in Next.js 14 and TypeScript with PDF export ([Live Demo](https://ai-fitness-coach-cyan.vercel.app)).
+- [**DeepCipher Studio**](https://github.com/deepakparagi/deepcipher.studio) — Interactive WebGL and motion engineering showcase ([Live Demo](https://deepcipher-studio.vercel.app)).
 
 ### Connect
 
