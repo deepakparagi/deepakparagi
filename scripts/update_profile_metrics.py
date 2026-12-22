@@ -1,4 +1,4 @@
-"""Generate live GitHub profile SVG cards and recent activity from GitHub GraphQL API."""
+"""Generate live Obsidian/Cyan GitHub profile SVG metrics and heatmap from GraphQL API."""
 
 from __future__ import annotations
 
@@ -42,8 +42,6 @@ query($login: String!) {
     }
     contributionsCollection {
       totalCommitContributions
-      totalPullRequestContributions
-      totalIssueContributions
       contributionCalendar {
         totalContributions
         weeks {
@@ -60,11 +58,11 @@ query($login: String!) {
 """
 
 LEVEL_COLORS = {
-    "NONE": "#111827",
-    "FIRST_QUARTILE": "#064E3B",
-    "SECOND_QUARTILE": "#059669",
-    "THIRD_QUARTILE": "#10B981",
-    "FOURTH_QUARTILE": "#00FF9D",
+    "NONE": "#0E111A",
+    "FIRST_QUARTILE": "#1E1B4B",
+    "SECOND_QUARTILE": "#4338CA",
+    "THIRD_QUARTILE": "#0891B2",
+    "FOURTH_QUARTILE": "#22D3EE",
 }
 
 
@@ -88,47 +86,30 @@ def fetch_graphql() -> dict:
     return payload["data"]["user"]
 
 
-def render_metrics_svg(user: dict, total_stars: int, updated: str) -> str:
+def render_metrics_svg(user: dict, total_stars: int) -> str:
     repos = user["repositories"]["totalCount"]
     followers = user["followers"]["totalCount"]
-    following = user["following"]["totalCount"]
     cc = user["contributionsCollection"]
     contribs = cc["contributionCalendar"]["totalContributions"]
     commits = cc["totalCommitContributions"]
 
-    return f"""<svg width="470" height="220" viewBox="0 0 470 220" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect width="470" height="220" rx="14" fill="#0A0E17" stroke="#1E293B" stroke-width="1.5"/>
-  <text x="24" y="34" fill="#00FF9D" font-family="ui-monospace, monospace" font-size="13" font-weight="700" letter-spacing="1">LIVE GITHUB TELEMETRY</text>
+    return f"""<svg width="470" height="190" viewBox="0 0 470 190" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="470" height="190" fill="#06080E" stroke="#E2E6F0" stroke-opacity="0.1"/>
+  <text x="24" y="34" fill="#22D3EE" font-family="ui-monospace, monospace" font-size="11" letter-spacing="2">GITHUB TELEMETRY</text>
   <text x="446" y="34" text-anchor="end" fill="#64748B" font-family="ui-monospace, monospace" font-size="11">@{html.escape(user['login'])}</text>
-  <line x1="24" y1="48" x2="446" y2="48" stroke="#1E293B"/>
+  <line x1="24" y1="48" x2="446" y2="48" stroke="#E2E6F0" stroke-opacity="0.08"/>
 
-  <g transform="translate(24, 68)">
-    <rect x="0" y="0" width="132" height="58" rx="10" fill="#0F172A" stroke="#1E293B"/>
-    <text x="14" y="22" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="11">PUBLIC REPOS</text>
-    <text x="14" y="46" fill="#F8FAFC" font-family="sans-serif" font-size="22" font-weight="700">{repos}</text>
+  <text x="24" y="84" fill="#64748B" font-family="ui-monospace, monospace" font-size="10" letter-spacing="1.4">PUBLIC REPOS</text>
+  <text x="24" y="110" fill="#FFFFFF" font-family="sans-serif" font-size="26" font-weight="700">{repos}</text>
 
-    <rect x="145" y="0" width="132" height="58" rx="10" fill="#0F172A" stroke="#1E293B"/>
-    <text x="159" y="22" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="11">CONTRIBUTIONS</text>
-    <text x="159" y="46" fill="#00FF9D" font-family="sans-serif" font-size="22" font-weight="700">{contribs}</text>
+  <text x="175" y="84" fill="#64748B" font-family="ui-monospace, monospace" font-size="10" letter-spacing="1.4">CONTRIBUTIONS (1Y)</text>
+  <text x="175" y="110" fill="#22D3EE" font-family="sans-serif" font-size="26" font-weight="700">{contribs}</text>
 
-    <rect x="290" y="0" width="132" height="58" rx="10" fill="#0F172A" stroke="#1E293B"/>
-    <text x="304" y="22" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="11">COMMITS (1Y)</text>
-    <text x="304" y="46" fill="#38BDF8" font-family="sans-serif" font-size="22" font-weight="700">{commits}</text>
-  </g>
+  <text x="342" y="84" fill="#64748B" font-family="ui-monospace, monospace" font-size="10" letter-spacing="1.4">COMMITS (1Y)</text>
+  <text x="342" y="110" fill="#A5B4FC" font-family="sans-serif" font-size="26" font-weight="700">{commits}</text>
 
-  <g transform="translate(24, 138)">
-    <rect x="0" y="0" width="132" height="58" rx="10" fill="#0F172A" stroke="#1E293B"/>
-    <text x="14" y="22" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="11">TOTAL STARS</text>
-    <text x="14" y="46" fill="#FBBF24" font-family="sans-serif" font-size="22" font-weight="700">{total_stars}</text>
-
-    <rect x="145" y="0" width="132" height="58" rx="10" fill="#0F172A" stroke="#1E293B"/>
-    <text x="159" y="22" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="11">FOLLOWERS</text>
-    <text x="159" y="46" fill="#C084FC" font-family="sans-serif" font-size="22" font-weight="700">{followers}</text>
-
-    <rect x="290" y="0" width="132" height="58" rx="10" fill="#0F172A" stroke="#1E293B"/>
-    <text x="304" y="22" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="11">FOLLOWING</text>
-    <text x="304" y="46" fill="#E2E8F0" font-family="sans-serif" font-size="22" font-weight="700">{following}</text>
-  </g>
+  <line x1="24" y1="130" x2="446" y2="130" stroke="#E2E6F0" stroke-opacity="0.06"/>
+  <text x="24" y="160" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="12">STARS: <tspan fill="#FFFFFF">{total_stars}</tspan>   ·   FOLLOWERS: <tspan fill="#FFFFFF">{followers}</tspan></text>
 </svg>
 """
 
@@ -144,7 +125,7 @@ def render_languages_svg(lang_bytes: dict[str, tuple[int, str]]) -> str:
         seg_w = (size / total) * bar_w
         if idx == len(top) - 1:
             seg_w = max(0.0, 24.0 + bar_w - x)
-        bar_segments.append(f'<rect x="{x:.1f}" y="66" width="{seg_w:.1f}" height="10" fill="{color}"/>')
+        bar_segments.append(f'<rect x="{x:.1f}" y="66" width="{seg_w:.1f}" height="6" fill="{color}"/>')
         x += seg_w
 
     rows = []
@@ -152,27 +133,22 @@ def render_languages_svg(lang_bytes: dict[str, tuple[int, str]]) -> str:
         col = i % 2
         row = i // 2
         rx = 24 + col * 218
-        ry = 104 + row * 34
+        ry = 104 + row * 30
         pct = (size / total) * 100
         rows.append(
-            f'<circle cx="{rx + 6}" cy="{ry - 4}" r="5" fill="{color}"/>'
-            f'<text x="{rx + 18}" y="{ry}" fill="#E2E8F0" font-family="sans-serif" font-size="13">{html.escape(name)}</text>'
-            f'<text x="{rx + 195}" y="{ry}" text-anchor="end" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="12">{pct:.1f}%</text>'
+            f'<circle cx="{rx + 5}" cy="{ry - 4}" r="4" fill="{color}"/>'
+            f'<text x="{rx + 16}" y="{ry}" fill="#E2E6F0" font-family="sans-serif" font-size="12">{html.escape(name)}</text>'
+            f'<text x="{rx + 195}" y="{ry}" text-anchor="end" fill="#64748B" font-family="ui-monospace, monospace" font-size="11">{pct:.1f}%</text>'
         )
 
-    return f"""<svg width="470" height="220" viewBox="0 0 470 220" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <clipPath id="barClip"><rect x="24" y="66" width="422" height="10" rx="5"/></clipPath>
-  </defs>
-  <rect width="470" height="220" rx="14" fill="#0A0E17" stroke="#1E293B" stroke-width="1.5"/>
-  <text x="24" y="34" fill="#38BDF8" font-family="ui-monospace, monospace" font-size="13" font-weight="700" letter-spacing="1">VERIFIED CODEBASE LANGUAGES</text>
-  <text x="446" y="34" text-anchor="end" fill="#64748B" font-family="ui-monospace, monospace" font-size="11">BY BYTE VOLUME</text>
-  <line x1="24" y1="48" x2="446" y2="48" stroke="#1E293B"/>
+    return f"""<svg width="470" height="190" viewBox="0 0 470 190" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="470" height="190" fill="#06080E" stroke="#E2E6F0" stroke-opacity="0.1"/>
+  <text x="24" y="34" fill="#A5B4FC" font-family="ui-monospace, monospace" font-size="11" letter-spacing="2">VERIFIED LANGUAGES</text>
+  <text x="446" y="34" text-anchor="end" fill="#64748B" font-family="ui-monospace, monospace" font-size="11">BYTE VOLUME</text>
+  <line x1="24" y1="48" x2="446" y2="48" stroke="#E2E6F0" stroke-opacity="0.08"/>
 
-  <rect x="24" y="66" width="422" height="10" rx="5" fill="#1E293B"/>
-  <g clip-path="url(#barClip)">
-    {''.join(bar_segments)}
-  </g>
+  <rect x="24" y="66" width="422" height="6" fill="#131722"/>
+  {''.join(bar_segments)}
   {''.join(rows)}
 </svg>
 """
@@ -187,13 +163,13 @@ def render_heatmap_svg(user: dict, updated: str) -> str:
         for di, day in enumerate(week["contributionDays"]):
             cx = 28 + wi * 17.4
             cy = 58 + di * 16
-            fill = LEVEL_COLORS.get(day["contributionLevel"], "#111827")
-            cells.append(f'<rect x="{cx:.1f}" y="{cy}" width="12.5" height="12.5" rx="3" fill="{fill}"/>')
+            fill = LEVEL_COLORS.get(day["contributionLevel"], "#0E111A")
+            cells.append(f'<rect x="{cx:.1f}" y="{cy}" width="12.5" height="12.5" rx="2" fill="{fill}"/>')
 
-    return f"""<svg width="960" height="196" viewBox="0 0 960 196" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect width="960" height="196" rx="14" fill="#0A0E17" stroke="#1E293B" stroke-width="1.5"/>
-  <text x="28" y="34" fill="#00FF9D" font-family="ui-monospace, monospace" font-size="13" font-weight="700" letter-spacing="1">CONTRIBUTION MATRIX · {total} CONTRIBUTIONS (LAST 12 MONTHS)</text>
-  <text x="932" y="34" text-anchor="end" fill="#64748B" font-family="ui-monospace, monospace" font-size="11">UPDATED {updated}</text>
+    return f"""<svg width="960" height="192" viewBox="0 0 960 192" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="960" height="192" fill="#06080E" stroke="#E2E6F0" stroke-opacity="0.1"/>
+  <text x="28" y="34" fill="#22D3EE" font-family="ui-monospace, monospace" font-size="11" letter-spacing="2">CONTRIBUTION MATRIX · {total} CONTRIBUTIONS (12M)</text>
+  <text x="932" y="34" text-anchor="end" fill="#64748B" font-family="ui-monospace, monospace" font-size="11">SYNCED {updated}</text>
   {''.join(cells)}
 </svg>
 """
@@ -204,12 +180,16 @@ def update_readme_recent(repos: list[dict], updated: str) -> None:
     if not readme.exists():
         return
     content = readme.read_text(encoding="utf-8")
-    lines = ["| Repository | Primary Language | Last Updated |", "|:---|:---|:---|"]
+    lines = ["| Repository | Language | Last Push |", "|:---|:---|:---|"]
     for repo in repos[:5]:
         lang = (repo.get("primaryLanguage") or {}).get("name") or "Docs"
         pushed = (repo.get("pushedAt") or "")[:10]
         lines.append(f"| [**{repo['name']}**]({repo['url']}) | `{lang}` | `{pushed}` |")
-    block = f"<!-- LIVE_RECENT_START -->\n" + "\n".join(lines) + f"\n\n<sub>Auto-synced via GitHub Actions on {updated}</sub>\n<!-- LIVE_RECENT_END -->"
+    block = (
+        "<!-- LIVE_RECENT_START -->\n"
+        + "\n".join(lines)
+        + f"\n\n<sub>Auto-synced via GitHub Actions on {updated}</sub>\n<!-- LIVE_RECENT_END -->"
+    )
     updated_content = re.sub(
         r"<!-- LIVE_RECENT_START -->.*?<!-- LIVE_RECENT_END -->",
         block,
@@ -233,7 +213,7 @@ def main() -> None:
             lang_bytes[name] = (prev_size + edge["size"], prev_color)
 
     updated = datetime.now(timezone.utc).strftime("%Y-%m-%d UTC")
-    (ASSETS / "metrics-card.svg").write_text(render_metrics_svg(user, total_stars, updated), encoding="utf-8")
+    (ASSETS / "metrics-card.svg").write_text(render_metrics_svg(user, total_stars), encoding="utf-8")
     (ASSETS / "languages-card.svg").write_text(render_languages_svg(lang_bytes), encoding="utf-8")
     (ASSETS / "contributions-heatmap.svg").write_text(render_heatmap_svg(user, updated), encoding="utf-8")
     update_readme_recent(repos, updated)
