@@ -1,0 +1,46 @@
+<svg width="960" height="210" viewBox="0 0 960 210" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="960" height="210" rx="14" fill="#0A0E17" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="28" y="34" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="12" letter-spacing="1.4">AI SYSTEMS ARCHITECTURE PIPELINE</text>
+
+  <!-- Node 1 -->
+  <rect x="28" y="60" width="154" height="106" rx="10" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.5"/>
+  <text x="105" y="92" text-anchor="middle" fill="#38BDF8" font-family="ui-monospace, monospace" font-size="13" font-weight="700">1. CLIENT UI</text>
+  <text x="105" y="118" text-anchor="middle" fill="#CBD5E1" font-family="sans-serif" font-size="12">Next.js / React</text>
+  <text x="105" y="138" text-anchor="middle" fill="#64748B" font-family="ui-monospace, monospace" font-size="11">TypeScript · SSE</text>
+
+  <path d="M186 113 L212 113" stroke="#00FF9D" stroke-width="2" stroke-dasharray="4 3"/>
+  <polygon points="212,108 220,113 212,118" fill="#00FF9D"/>
+
+  <!-- Node 2 -->
+  <rect x="224" y="60" width="154" height="106" rx="10" fill="#0F172A" stroke="#00FF9D" stroke-opacity="0.5"/>
+  <text x="301" y="92" text-anchor="middle" fill="#00FF9D" font-family="ui-monospace, monospace" font-size="13" font-weight="700">2. API LAYER</text>
+  <text x="301" y="118" text-anchor="middle" fill="#CBD5E1" font-family="sans-serif" font-size="12">FastAPI / Flask</text>
+  <text x="301" y="138" text-anchor="middle" fill="#64748B" font-family="ui-monospace, monospace" font-size="11">Auth · Validation</text>
+
+  <path d="M382 113 L408 113" stroke="#38BDF8" stroke-width="2" stroke-dasharray="4 3"/>
+  <polygon points="408,108 416,113 408,118" fill="#38BDF8"/>
+
+  <!-- Node 3 -->
+  <rect x="420" y="60" width="166" height="106" rx="10" fill="#0F172A" stroke="#A855F7" stroke-opacity="0.55"/>
+  <text x="503" y="92" text-anchor="middle" fill="#C084FC" font-family="ui-monospace, monospace" font-size="13" font-weight="700">3. RAG / INGEST</text>
+  <text x="503" y="118" text-anchor="middle" fill="#CBD5E1" font-family="sans-serif" font-size="12">PyMuPDF · ChromaDB</text>
+  <text x="503" y="138" text-anchor="middle" fill="#64748B" font-family="ui-monospace, monospace" font-size="11">Embeddings · NLP</text>
+
+  <path d="M590 113 L616 113" stroke="#A855F7" stroke-width="2" stroke-dasharray="4 3"/>
+  <polygon points="616,108 624,113 616,118" fill="#A855F7"/>
+
+  <!-- Node 4 -->
+  <rect x="628" y="60" width="154" height="106" rx="10" fill="#0F172A" stroke="#00FF9D" stroke-opacity="0.5"/>
+  <text x="705" y="92" text-anchor="middle" fill="#00FF9D" font-family="ui-monospace, monospace" font-size="13" font-weight="700">4. AI MODEL</text>
+  <text x="705" y="118" text-anchor="middle" fill="#CBD5E1" font-family="sans-serif" font-size="12">Ollama / LLMs</text>
+  <text x="705" y="138" text-anchor="middle" fill="#64748B" font-family="ui-monospace, monospace" font-size="11">Scikit-Learn · TF-IDF</text>
+
+  <path d="M786 113 L812 113" stroke="#38BDF8" stroke-width="2" stroke-dasharray="4 3"/>
+  <polygon points="812,108 820,113 812,118" fill="#38BDF8"/>
+
+  <!-- Node 5 -->
+  <rect x="824" y="60" width="108" height="106" rx="10" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.5"/>
+  <text x="878" y="92" text-anchor="middle" fill="#38BDF8" font-family="ui-monospace, monospace" font-size="13" font-weight="700">5. OUTPUT</text>
+  <text x="878" y="118" text-anchor="middle" fill="#CBD5E1" font-family="sans-serif" font-size="12">Grounded</text>
+  <text x="878" y="138" text-anchor="middle" fill="#64748B" font-family="ui-monospace, monospace" font-size="11">SQL · UI</text>
+</svg>

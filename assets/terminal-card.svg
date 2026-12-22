@@ -1,0 +1,22 @@
+<svg width="960" height="270" viewBox="0 0 960 270" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="960" height="270" rx="14" fill="#0A0E17" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="0" y="0" width="960" height="38" rx="14" fill="#0F172A"/>
+  <rect x="0" y="24" width="960" height="14" fill="#0F172A"/>
+  <line x1="0" y1="38" x2="960" y2="38" stroke="#1E293B"/>
+
+  <circle cx="24" cy="19" r="6" fill="#EF4444"/>
+  <circle cx="44" cy="19" r="6" fill="#F59E0B"/>
+  <circle cx="64" cy="19" r="6" fill="#10B981"/>
+  <text x="480" y="23" text-anchor="middle" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">deepak@deepcipher-lab: ~</text>
+
+  <text x="28" y="72" fill="#00FF9D" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">$ whoami</text>
+  <text x="28" y="96" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">Deepak Paragi — AI &amp; Full-Stack Systems Engineer (DeepCipherAI)</text>
+
+  <text x="28" y="130" fill="#00FF9D" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">$ current_focus</text>
+  <text x="28" y="154" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">LLM Applications | RAG Pipelines (ChromaDB + Ollama) | FastAPI | Next.js</text>
+
+  <text x="28" y="188" fill="#00FF9D" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">$ mission</text>
+  <text x="28" y="212" fill="#C084FC" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">Building practical, production-grade AI systems &amp; intelligent software products.</text>
+
+  <text x="28" y="244" fill="#00FF9D" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">$ <tspan fill="#64748B">_</tspan></text>
+</svg>

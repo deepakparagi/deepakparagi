@@ -1,0 +1,43 @@
+name: Update Live GitHub Profile Metrics
+
+on:
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - scripts/update_profile_metrics.py
+      - README.md
+
+permissions:
+  contents: write
+
+jobs:
+  update-metrics:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate live SVG cards & recent activity
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: deepakparagi
+        run: python scripts/update_profile_metrics.py
+
+      - name: Commit updated metrics
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -n "$(git status --porcelain assets README.md)" ]; then
+            git add assets/metrics-card.svg assets/languages-card.svg assets/contributions-heatmap.svg README.md
+            git commit -m "chore: refresh live GitHub profile telemetry"
+            git push
+          fi
