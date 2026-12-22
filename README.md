@@ -2,19 +2,17 @@
 
 <img src="./assets/hero-banner.svg" alt="Deepak Paragi — AI Engineer" width="100%" />
 
-<br/>
+<br/><br/>
 
-**[Enter Interactive 3D Lab → `deepakparagi.github.io/deepcipher-portfolio`](https://deepakparagi.github.io/deepcipher-portfolio/)**
-
-<sub>Interactive WebGL Neural Core · 3D 6-Stage AI Pipeline · Live GitHub Telemetry · Terminal</sub>
+### [→ Launch Interactive 3D Portfolio · `deepakparagi.github.io/deepcipher-portfolio`](https://deepakparagi.github.io/deepcipher-portfolio/)
 
 </div>
 
 ---
 
-### Identity
+I'm **Deepak Paragi**, an AI Engineer and Founder at **DeepCipher Studio / DeepCipherAI**. I design and build practical **LLM applications**, **Retrieval-Augmented Generation (RAG)** systems, and **full-stack AI software** using Python, FastAPI, TypeScript, Next.js, and WebGL.
 
-I am **Deepak Paragi** (`@deepakparagi`), Founder at **DeepCipher Studio / DeepCipherAI** — an AI & Full-Stack Systems Engineer building practical LLM applications, Retrieval-Augmented Generation (RAG) pipelines, and production web software.
+### Selected Work
 
 ```text
 $ whoami          Deepak Paragi — AI Engineer & Full-Stack Systems Builder
@@ -81,4 +79,4 @@ $ live_lab        https://deepakparagi.github.io/deepcipher-portfolio/
 
 ### Connect
 
-[**Interactive 3D Portfolio**](https://deepakparagi.github.io/deepcipher-portfolio/) · [**LinkedIn**](https://www.linkedin.com/in/deepak-paragi-501140261/) · [**X (@Deepak_Paragi)**](https://x.com/Deepak_Paragi) · [**deepakparagi03@gmail.com**](mailto:deepakparagi03@gmail.com)
+[**Interactive 3D Experience**](https://deepakparagi.github.io/deepcipher-portfolio/) · [**LinkedIn**](https://www.linkedin.com/in/deepak-paragi-501140261/) · [**X (@Deepak_Paragi)**](https://x.com/Deepak_Paragi) · [**deepakparagi03@gmail.com**](mailto:deepakparagi03@gmail.com)
