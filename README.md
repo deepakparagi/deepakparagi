@@ -50,11 +50,11 @@ I am **Deepak Paragi**, an **AI & Full-Stack Systems Engineer** and founder at *
 <!-- LIVE_RECENT_START -->
 | Repository | Primary Language | Last Updated |
 |:---|:---|:---|
+| [**deepakparagi**](https://github.com/deepakparagi/deepakparagi) | `Python` | `2026-12-22` |
 | [**atelier-nor**](https://github.com/deepakparagi/atelier-nor) | `TypeScript` | `2026-10-23` |
 | [**deepcipher.studio**](https://github.com/deepakparagi/deepcipher.studio) | `TypeScript` | `2026-10-23` |
 | [**Student-portal**](https://github.com/deepakparagi/Student-portal) | `TypeScript` | `2026-10-22` |
 | [**Smart-Edu**](https://github.com/deepakparagi/Smart-Edu) | `TypeScript` | `2026-10-13` |
-| [**brown-sugar-dc**](https://github.com/deepakparagi/brown-sugar-dc) | `TypeScript` | `2026-10-09` |
 
 <sub>Auto-synced via GitHub Actions on 2026-12-22 UTC</sub>
 <!-- LIVE_RECENT_END -->
