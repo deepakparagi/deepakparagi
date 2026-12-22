@@ -4,7 +4,7 @@
 
 <br/><br/>
 
-### [→ Launch Interactive 3D Portfolio · `deepakparagi.github.io/deepcipher-portfolio`](https://deepakparagi.github.io/deepcipher-portfolio/)
+### [→ Launch Interactive 3D Portfolio · `deepakparagi.github.io/Deepak-Paragi-Portfolio`](https://deepakparagi.github.io/Deepak-Paragi-Portfolio/)
 
 </div>
 
@@ -22,4 +22,4 @@ I'm **Deepak Paragi**, an AI Engineer and Founder at **DeepCipher Studio / DeepC
 
 ### Connect
 
-[**Interactive 3D Experience**](https://deepakparagi.github.io/deepcipher-portfolio/) · [**LinkedIn**](https://www.linkedin.com/in/deepak-paragi-501140261/) · [**X (@Deepak_Paragi)**](https://x.com/Deepak_Paragi) · [**deepakparagi03@gmail.com**](mailto:deepakparagi03@gmail.com)
+[**Interactive 3D Portfolio**](https://deepakparagi.github.io/Deepak-Paragi-Portfolio/) · [**LinkedIn**](https://www.linkedin.com/in/deepak-paragi-501140261/) · [**X (@Deepak_Paragi)**](https://x.com/Deepak_Paragi) · [**deepakparagi03@gmail.com**](mailto:deepakparagi03@gmail.com)
